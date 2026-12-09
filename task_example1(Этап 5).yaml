@@ -1,0 +1,66 @@
+program:
+  # Загружаем эталонное число 121 в ячейку 0
+  - cmd: load_const
+    B: 0
+    C: 121
+
+  # Заполняем исходный вектор длины 8 по адресам 10..17
+  - cmd: load_const
+    B: 10
+    C: 121
+  - cmd: load_const
+    B: 11
+    C: 50
+  - cmd: load_const
+    B: 12
+    C: 121
+  - cmd: load_const
+    B: 13
+    C: 0
+  - cmd: load_const
+    B: 14
+    C: 999
+  - cmd: load_const
+    B: 15
+    C: 121
+  - cmd: load_const
+    B: 16
+    C: 120
+  - cmd: load_const
+    B: 17
+    C: 122
+
+  # Поэлементно сравниваем каждый элемент вектора с числом 121 (ячейка 0)
+  # и записываем результат обратно в исходный вектор (ячейки 10..17)
+  - cmd: not_equal
+    B: 10
+    C: 10
+    D: 0
+  - cmd: not_equal
+    B: 11
+    C: 11
+    D: 0
+  - cmd: not_equal
+    B: 12
+    C: 12
+    D: 0
+  - cmd: not_equal
+    B: 13
+    C: 13
+    D: 0
+  - cmd: not_equal
+    B: 14
+    C: 14
+    D: 0
+  - cmd: not_equal
+    B: 15
+    C: 15
+    D: 0
+  - cmd: not_equal
+    B: 16
+    C: 16
+    D: 0
+  - cmd: not_equal
+    B: 17
+    C: 17
+    D: 0
