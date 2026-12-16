@@ -25,5 +25,5 @@
 ## Запуск ассемблера
 
 ```bash
-python assembler.py -i program.yaml -o output.bin --test
+python scr/assembler.py -i program.yaml -o output.bin --test
 ```
