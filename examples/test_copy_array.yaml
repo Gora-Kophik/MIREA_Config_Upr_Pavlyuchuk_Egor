@@ -1,0 +1,67 @@
+program:
+  # 1. Инициализируем исходный массив по адресам 10..13
+  - cmd: load_const
+    B: 10
+    C: 100
+  - cmd: load_const
+    B: 11
+    C: 200
+  - cmd: load_const
+    B: 12
+    C: 300
+  - cmd: load_const
+    B: 13
+    C: 400
+
+  # 2. В ячейку 0 записываем базовый адрес исходного массива (10)
+  - cmd: load_const
+    B: 0
+    C: 10
+
+  # Копируем элемент 0 (адрес 10 + 0 -> адрес 20)
+  - cmd: read_mem
+    B: 0
+    C: 0
+    D: 1
+  - cmd: load_const
+    B: 2
+    C: 20
+  - cmd: write_mem
+    B: 1
+    C: 2
+
+  # Копируем элемент 1 (адрес 10 + 1 -> адрес 21)
+  - cmd: read_mem
+    B: 1
+    C: 0
+    D: 1
+  - cmd: load_const
+    B: 2
+    C: 21
+  - cmd: write_mem
+    B: 1
+    C: 2
+
+  # Копируем элемент 2 (адрес 10 + 2 -> адрес 22)
+  - cmd: read_mem
+    B: 2
+    C: 0
+    D: 1
+  - cmd: load_const
+    B: 2
+    C: 22
+  - cmd: write_mem
+    B: 1
+    C: 2
+
+  # Копируем элемент 3 (адрес 10 + 3 -> адрес 23)
+  - cmd: read_mem
+    B: 3
+    C: 0
+    D: 1
+  - cmd: load_const
+    B: 2
+    C: 23
+  - cmd: write_mem
+    B: 1
+    C: 2
